@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile World - Begusarai</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f4f7;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #1a73e8;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        header img {
+            width: 120px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+        nav {
+            background: #0d47a1;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            font-size: 18px;
+            text-decoration: none;
+        }
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 20px;
+        }
+        h2 {
+            color: #0d47a1;
+        }
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            width: 250px;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        .card:hover {
+            transform: scale(1.05);
+        }
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        footer {
+            background: #1a73e8;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        .contact-form {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 60%;
+            margin: 30px auto;
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #bbb;
+        }
+        .contact-form button {
+            background: #1a73e8;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .contact-form button:hover {
+            background: #0d47a1;
+        }
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25d366;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <!-- Shop Logo -->
+    <img src="https://via.placeholder.com/120x120?text=Logo" alt="Shop Logo">
+    <h1>Mobile World – Latest Smartphones</h1>
+    <p>Near GD College, Begusarai</p>
+    <p><strong>Contact: +91-9876543210</strong></p>
+</header>
+
+<nav>
+    <a href="#redmi">Redmi</a>
+    <a href="#iphone">iPhone</a>
+    <a href="#samsung">Samsung</a>
+    <a href="#others">Others</a>
+    <a href="#contact">Contact</a>
+    <a href="#map">Location</a>
+</nav>
+
+
+<div class="container">
+
+    <!-- Redmi Section -->
+    <h2 id="redmi">Latest Redmi Phones</h2>
+    <div class="products">
+        <div class="card">
+            <img src="https://via.placeholder.com/250x180?text=Redmi+Note+13" alt="Redmi Note 13">
+            <h3>Redmi Note 13</h3>
+            <p>Price: ₹14,999</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x180?text=Redmi+12+5G" alt="Redmi 12 5G">
+            <h3>Redmi 12 5G</h3>
+            <p>Price: ₹12,499</p>
+        </div>
+    </div>
+
+    <!-- iPhone Section -->
+    <h2 id="iphone">Latest iPhones</h2>
+    <div class="products">
+        <div class="card">
+            <img src="https://via.placeholder.com/250x180?text=iPhone+15" alt="iPhone 15">
+            <h3>iPhone 15</h3>
+            <p>Price: ₹79,999</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x180?text=iPhone+14" alt="iPhone 14">
+            <h3>iPhone 14</h3>
+            <p>Price: ₹69,999</p>
+        </div>
+    </div>
+
+    <!-- Samsung Section -->
+    <h2 id="samsung">Latest Samsung Phones</h2>
+    <div class="products">
+        <div class="card">
+            <img src="https://via.placeholder.com/250x180?text=Samsung+S23" alt="Samsung S23">
+            <h3>Samsung Galaxy S23</h3>
+            <p>Price: ₹89,999</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x180?text=Samsung+A54" alt="Samsung A54">
+            <h3>Samsung A54</h3>
+            <p>Price: ₹32,999</p>
+        </div>
+    </div>
+
+    <!-- Other Phones -->
+    <h2 id="others">Other Popular Brands</h2>
+    <div class="products">
+        <div class="card">
+            <img src="https://via.placeholder.com/250x180?text=Realme+11" alt="Realme 11">
+            <h3>Realme 11</h3>
+            <p>Price: ₹18,999</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x180?text=Vivo+V29" alt="Vivo V29">
+            <h3>Vivo V29</h3>
+            <p>Price: ₹28,499</p>
+        </div>
+    </div>
+
+</div>
+
+
+<!-- Contact Form -->
+<div class="contact-form" id="contact">
+    <h2>Contact / Enquiry Form</h2>
+    <form>
+        <input type="text" placeholder="Enter your name" required>
+        <input type="text" placeholder="Enter your mobile number" required>
+        <input type="email" placeholder="Enter your email" required>
+        <textarea rows="4" placeholder="Your message"></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+
+<!-- Google Map Section -->
+<h2 id="map" style="text-align:center;">Find Us on Google Map</h2>
+<div style="width:100%; text-align:center;">
+    <iframe 
+        src="https://www.google.com/maps?q=GD+College+Begusarai&output=embed" 
+        width="90%" 
+        height="350" 
+        style="border:0; border-radius:10px;" 
+        allowfullscreen>
+    </iframe>
+</div>
+
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/919876543210" class="whatsapp-btn">💬 WhatsApp</a>
+
+
+<footer>
+    <p>© 2025 Mobile World – Near GD College, Begusarai</p>
+    <p>Contact Number: <strong>+91-9876543210</strong></p>
+</footer>
+
+</body>
+</html>
